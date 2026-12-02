@@ -88,7 +88,7 @@ BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX_LOCATION := 1
 BOARD_SUPER_PARTITION_SIZE := 8136949760
 BOARD_SUPER_PARTITION_GROUPS := main
 BOARD_MAIN_SIZE := 8136949760
-BOARD_MAIN_PARTITION_LIST := version.20632 version.20633 version.20630 version.20631 vendor version.20637 version.20634 version.20635 version.20638 version.20639 system oppo_product oppo_engineering
+BOARD_MAIN_PARTITION_LIST := vendor system
 
 # system.prop
 TARGET_SYSTEM_PROP := $(LOCAL_PATH)/system.prop
